@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohit Kumar | Python Full Stack Developer & AI Specialist</title>
+    <meta name="description"
+        content="Portfolio of Rohit Kumar - Python Full Stack Developer & Generative AI Specialist with 3+ years of experience building scalable applications, AI agent frameworks, and secure EDR platforms.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Top Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation Header -->
+    <header id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-accent">&lt;</span>Rohit<span class="logo-accent">.Dev /&gt;</span>
+            </a>
+
+            <nav class="nav-links" id="nav-menu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle dark/light theme" class="theme-btn">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button id="menu-toggle" aria-label="Toggle mobile menu" class="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span> Available for Opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Rohit Kumar</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    I am a <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    Python Full Stack Developer with 3+ years of experience building and deploying scalable web
+                    applications. Specializing in high-performance REST APIs, DevOps automation, and state-of-the-art
+                    Generative AI and LLM-based solutions.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#experience" class="btn btn-primary">View Projects <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="hero-socials">
+                    <span class="social-label">Connect:</span>
+                    <a href="https://github.com/Rohit-Yadav123" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub" class="social-icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/rohit-kumar-yadav-32b963293/" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="mailto:rohitkumarstp100@gmail.com" aria-label="Email" class="social-icon"><i
+                            class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+918400138837" aria-label="Phone" class="social-icon"><i
+                            class="fa-solid fa-phone"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-image-area">
+                <div class="profile-card-wrapper">
+                    <div class="glow-bg"></div>
+                    <div class="profile-card">
+                        <img src="./rohit.png" alt="Rohit Kumar Profile Picture" class="profile-img">
+                        <div class="profile-overlay-info">
+                            <span class="overlay-tag"><i class="fa-solid fa-location-dot"></i> New Delhi, India</span>
+                            <span class="overlay-tag"><i class="fa-solid fa-code"></i> Python Full Stack
+                                Developer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about" aria-label="Scroll down">
+                <div class="mouse-icon">
+                    <div class="wheel"></div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Quick Stats -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-card">
+                <h3 class="stat-number">3+</h3>
+                <p class="stat-label">Years of Experience</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number">50+</h3>
+                <p class="stat-label">Technical Articles Written</p>
+            </div>
+            <div class="stat-card">
+                <h3 class="stat-number">20+</h3>
+                <p class="stat-label">Completed Projects</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Bridging robust backend engineering with intelligent AI capabilities</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text-content">
+                    <h3>Who I Am</h3>
+                    <p>
+                        I am a passionate backend developer who thrives on solving complex structural, automation, and
+                        DevOps challenges. With a solid foundation in Computer Science and over three years in the
+                        industry, my experience ranges from securing enterprise EDR (Endpoint Detection and Response)
+                        systems at DRDO to designing cutting-edge agentic workflows utilizing Large Language Models
+                        (LLMs).
+                    </p>
+                    <p>
+                        I focus on writing clean, modular, and well-tested code, deploying reliable systems using Docker
+                        and GitLab CI/CD, and maximizing resource efficiency in databases like MongoDB, PostgreSQL, and
+                        Qdrant.
+                    </p>
+                    <div class="resume-download-box">
+                        <a href="./Rohit_Kumar_Resume.pdf" class="btn btn-outline" download>
+                            <i class="fa-solid fa-file-pdf"></i> Download Resume PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="about-cards-area">
+                    <div class="info-bubble">
+                        <div class="bubble-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="bubble-details">
+                            <h4>Education</h4>
+                            <p><strong>B.Tech in IT</strong> (CGPA: 8.81/10)</p>
+                            <p class="bubble-sub">UIET Kanpur (2018 – 2022)</p>
+                        </div>
+                    </div>
+
+                    <div class="info-bubble">
+                        <div class="bubble-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="bubble-details">
+                            <h4>Key Strengths</h4>
+                            <p>Generative AI/RAG, APIs, Microservices, DevOps Integration, Cyber Security</p>
+                        </div>
+                    </div>
+
+                    <div class="info-bubble">
+                        <div class="bubble-icon"><i class="fa-solid fa-users"></i></div>
+                        <div class="bubble-details">
+                            <h4>Leadership & Mentorship</h4>
+                            <p>Led 6-member COVID-19 response team; Mentored students at Chegg India for 2+ years</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">My core stack and tech competencies mapped by domain</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Skill Category 1 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-code-branch category-icon"></i>
+                        <h3>Languages & Concepts</h3>
+                    </div>
+                    <div class="skill-badges">
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">JavaScript</span>
+                        <span class="skill-badge">SQL</span>
+                        <span class="skill-badge">Data Structures</span>
+                        <span class="skill-badge">OOP</span>
+                        <span class="skill-badge">OS</span>
+                        <span class="skill-badge">DBMS</span>
+                        <span class="skill-badge">SDLC</span>
+                    </div>
+                </div>
+
+                <!-- Skill Category 2 -->
+                <div class="skill-category-card highlight-card">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-brain category-icon"></i>
+                        <h3>Generative AI & LLM</h3>
+                    </div>
+                    <div class="skill-badges">
+                        <span class="skill-badge ai-badge">LangChain</span>
+                        <span class="skill-badge ai-badge">LlamaIndex</span>
+                        <span class="skill-badge ai-badge">Ollama</span>
+                        <span class="skill-badge ai-badge">RAG</span>
+                        <span class="skill-badge ai-badge">Prompt Engineering</span>
+                        <span class="skill-badge ai-badge">Embeddings</span>
+                        <span class="skill-badge ai-badge">Vector Databases</span>
+                    </div>
+                </div>
+
+                <!-- Skill Category 3 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-cube category-icon"></i>
+                        <h3>Frameworks & Web</h3>
+                    </div>
+                    <div class="skill-badges">
+                        <span class="skill-badge">Django</span>
+                        <span class="skill-badge">FastAPI</span>
+                        <span class="skill-badge">Flask</span>
+                        <span class="skill-badge">DRF (Django Rest Framework)</span>
+                        <span class="skill-badge">React</span>
+                        <span class="skill-badge">REST API Development</span>
+                        <span class="skill-badge">NumPy</span>
+                        <span class="skill-badge">Pandas</span>
+                    </div>
+                </div>
+
+                <!-- Skill Category 4 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-server category-icon"></i>
+                        <h3>Tools & DevOps</h3>
+                    </div>
+                    <div class="skill-badges">
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">Docker</span>
+                        <span class="skill-badge">GitLab CI/CD</span>
+                        <span class="skill-badge">ELK Stack</span>
+                        <span class="skill-badge">Nginx</span>
+                        <span class="skill-badge">Gunicorn</span>
+                        <span class="skill-badge">Celery</span>
+                        <span class="skill-badge">DefectDojo</span>
+                    </div>
+                </div>
+
+                <!-- Skill Category 5 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-database category-icon"></i>
+                        <h3>Databases & Brokerage</h3>
+                    </div>
+                    <div class="skill-badges">
+                        <span class="skill-badge">PostgreSQL</span>
+                        <span class="skill-badge">MongoDB</span>
+                        <span class="skill-badge">MySQL</span>
+                        <span class="skill-badge">Qdrant (Vector DB)</span>
+                        <span class="skill-badge">Redis</span>
+                        <span class="skill-badge">RabbitMQ</span>
+                    </div>
+                </div>
+
+                <!-- Skill Category 6 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <i class="fa-solid fa-shield-halved category-icon"></i>
+                        <h3>Cloud & Security</h3>
+                    </div>
+                    <div class="skill-badges">
+                        <span class="skill-badge">AWS (EC2, S3, Lambda)</span>
+                        <span class="skill-badge">JWT Authentication</span>
+                        <span class="skill-badge">RBAC (Role Based Access Control)</span>
+                        <span class="skill-badge">Linux Administration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Projects Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Work & Project History</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">A timeline of my professional experience and key technical products built
+                </p>
+            </div>
+
+            <!-- Tabbed Experience Interface -->
+            <div class="experience-tabs-container">
+                <div class="tabs-nav" role="tablist">
+                    <button class="tab-btn active" data-tab="drdo" role="tab" aria-selected="true">
+                        <span>EDR Enterprise System</span>
+                        <span class="tab-date">DRDO / Innefu Labs</span>
+                    </button>
+                    <button class="tab-btn" data-tab="ai-agent" role="tab" aria-selected="false">
+                        <span>AI Deep Research Agent</span>
+                        <span class="tab-date">Generative AI</span>
+                    </button>
+                    <button class="tab-btn" data-tab="ml-malware" role="tab" aria-selected="false">
+                        <span>ML Malware Detection</span>
+                        <span class="tab-date">Android & ML</span>
+                    </button>
+                </div>
+
+                <div class="tabs-content-wrapper">
+                    <!-- Experience Tab 1: DRDO -->
+                    <div class="tab-panel active" id="panel-drdo" role="tabpanel">
+                        <div class="panel-header">
+                            <h3>Full Stack Developer</h3>
+                            <span class="panel-company">Innefu Labs Pvt Ltd, New Delhi, India</span>
+                            <span class="panel-duration"><i class="fa-regular fa-calendar-days"></i> Dec 2022 –
+                                Present</span>
+                        </div>
+                        <h4 class="project-subtitle">Endpoint Detection and Response (EDR) System</h4>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Elasticsearch</span>
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">Celery</span>
+                            <span class="tech-tag">Nginx</span>
+                        </div>
+
+                        <ul class="experience-list">
+                            <li>Designed and engineered an enterprise-grade Django-based EDR platform to securely
+                                monitor and manage <strong>10K+ geographically dispersed endpoint agents</strong> at
+                                scale.</li>
+                            <li>Built scalable, modular Django RESTful APIs with JWT authentication, RBAC, an ORM, and
+                                custom middleware.</li>
+                            <li>Enforced middleware-level security controls including rate limiting, request filtering,
+                                and OWASP Top 10 protections, <strong>improving overall system resilience by
+                                    60%</strong>.</li>
+                            <li>Developed a FastAPI-based reporting service to generate detailed per-endpoint audit
+                                reports covering security events.</li>
+                            <li>Architected a parent–child command pipeline in Flask, enabling secure bidirectional
+                                communication with acknowledgments.</li>
+                            <li>Automated application deployment across <strong>70+ locations</strong> using Bash
+                                scripting, significantly reducing manual operational effort.</li>
+                            <li>Engineered an ETL pipeline to parse and index JSON logs into Elasticsearch for real-time
+                                search and analytics.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Experience Tab 2: AI Research Agent -->
+                    <div class="tab-panel" id="panel-ai-agent" role="tabpanel">
+                        <div class="panel-header">
+                            <h3>AI-Powered Deep Research Agent</h3>
+                            <span class="panel-company">Independent / Generative AI Project</span>
+                            <span class="panel-duration"><i class="fa-regular fa-calendar-days"></i> Showcase
+                                Project</span>
+                        </div>
+                        <h4 class="project-subtitle">Next-gen Autonomous Web Researcher</h4>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">FastAPI</span>
+                            <span class="tech-tag">Ollama</span>
+                            <span class="tech-tag">Qdrant</span>
+                            <span class="tech-tag">LangChain</span>
+                            <span class="tech-tag">LLMs</span>
+                            <span class="tech-tag">Web Scraping</span>
+                        </div>
+
+                        <ul class="experience-list">
+                            <li>Built an AI-powered deep research agent in Python that crawls and aggregates data from
+                                multiple websites and generates structured, human-readable research reports using LLMs.
+                            </li>
+                            <li>Applied an iterative gap-analysis and refinement loop to identify missing context,
+                                re-query sources, and re-prompt LLMs, <strong>significantly improving accuracy,
+                                    relevance, and completeness of generated outputs</strong>.</li>
+                            <li>Standardized prompt strategies for summarization and insights to ensure consistent,
+                                high-quality report generation.</li>
+                            <li>Built the application as a FastAPI service to handle parallel crawling tasks and enable
+                                easy integration with other systems.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Experience Tab 3: Malware ML -->
+                    <div class="tab-panel" id="panel-ml-malware" role="tabpanel">
+                        <div class="panel-header">
+                            <h3>Android Malware Detection</h3>
+                            <span class="panel-company">Machine Learning Product</span>
+                            <span class="panel-duration"><i class="fa-regular fa-calendar-days"></i> Predictive Security
+                                Project</span>
+                        </div>
+                        <h4 class="project-subtitle">DEX-based Malicious App Classification</h4>
+
+                        <div class="tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Django REST Framework (DRF)</span>
+                            <span class="tech-tag">NumPy</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+
+                        <ul class="experience-list">
+                            <li>Built a machine learning model using DEX section-based features, <strong>trained on
+                                    40,000+ samples</strong>, to classify Android apps as malware or benign with high
+                                detection accuracy.</li>
+                            <li>Implemented token-based authentication workflows including login, registration, and
+                                password recovery.</li>
+                            <li>Optimized MongoDB aggregation and filtering queries, <strong>improving business-critical
+                                    data retrieval performance by 30%</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education, Certifications & Other Section -->
+    <section id="education" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education & Credentials</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Academic degrees, industry certifications, and key community contributions
+                </p>
+            </div>
+
+            <div class="education-credentials-grid">
+                <!-- Education Card -->
+                <div class="credential-card">
+                    <div class="credential-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="credential-body">
+                        <span class="cred-tag">Education</span>
+                        <h3>B.Tech in Information Technology</h3>
+                        <p class="cred-institution">University Institute of Engineering and Technology, Kanpur, India
+                        </p>
+                        <p class="cred-details">CGPA: <strong>8.81/10</strong></p>
+                        <span class="cred-date"><i class="fa-regular fa-calendar-days"></i> July 2018 – June 2022</span>
+                    </div>
+                </div>
+
+                <!-- Certifications Card -->
+                <div class="credential-card">
+                    <div class="credential-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <div class="credential-body">
+                        <span class="cred-tag">Certifications</span>
+                        <h3>Python Skill Certificate</h3>
+                        <p class="cred-institution">HackerRank</p>
+                        <span class="cred-date"><i class="fa-regular fa-calendar-days"></i> Issued 2020</span>
+                        <div class="cred-download-action" style="margin-bottom: 1.25rem;">
+                            <a href="https://www.hackerrank.com/certificates/e91fbff711c3" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-outline btn-xs">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> View Certificate
+                            </a>
+                        </div>
+
+                        <h3 class="cred-secondary-title">MERN Stack Development</h3>
+                        <p class="cred-institution">Wipro Velocity Program (Stackroute)</p>
+                        <span class="cred-date"><i class="fa-regular fa-calendar-days"></i> Issued 2022</span>
+                        <div class="cred-download-action">
+                            <a href="./stackroute.pdf" class="btn btn-outline btn-xs" download>
+                                <i class="fa-solid fa-download"></i> Download Stackroute Cert
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contributions Card -->
+                <div class="credential-card">
+                    <div class="credential-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                    <div class="credential-body">
+                        <span class="cred-tag">Contributions & Mentorship</span>
+                        <h3>COVID-19 Resource Site</h3>
+                        <p class="cred-desc">Led a 6-member team to develop a critical COVID-19 resource site launched
+                            by the Kanpur District Magistrate.</p>
+
+                        <h3 class="cred-secondary-title">Gold Author</h3>
+                        <p class="cred-desc">Authored <strong>50+ technical articles</strong> on software engineering as
+                            a Gold Author at cppsecrets.com.</p>
+                        <div class="cred-download-action" style="margin-bottom: 1.25rem;">
+                            <a href="./cppsecrets.pdf" class="btn btn-outline btn-xs" download>
+                                <i class="fa-solid fa-download"></i> Download cppsecrets Cert
+                            </a>
+                        </div>
+
+                        <h3 class="cred-secondary-title">Student Mentor</h3>
+                        <p class="cred-desc">Mentored students at Chegg India for 2+ years, helping them level up their
+                            programming skills.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">Let's connect! Reach out to me directly or connect via professional
+                    networks.</p>
+            </div>
+
+            <div class="contact-info-grid">
+                <!-- Card 1: Direct Contact -->
+                <div class="contact-display-card">
+                    <div class="cdc-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                    <h3>Direct Channels</h3>
+                    <p class="cdc-desc">Feel free to email or call for project discussions or job opportunities.</p>
+                    <div class="cdc-links">
+                        <a href="mailto:rohitkumarstp100@gmail.com" class="cdc-link">
+                            <i class="fa-solid fa-envelope"></i> rohitkumarstp100@gmail.com
+                        </a>
+                        <a href="tel:+918400138837" class="cdc-link">
+                            <i class="fa-solid fa-phone"></i> +91 8400138837
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Social Networks -->
+                <div class="contact-display-card">
+                    <div class="cdc-icon"><i class="fa-solid fa-share-nodes"></i></div>
+                    <h3>Professional Profiles</h3>
+                    <p class="cdc-desc">Check out my code repositories and professional background online.</p>
+                    <div class="cdc-links-row">
+                        <a href="https://github.com/Rohit-Yadav123" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-secondary social-btn">
+                            <i class="fa-brands fa-github"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/rohit-kumar-yadav-32b963293/" target="_blank"
+                            rel="noopener noreferrer" class="btn btn-secondary social-btn">
+                            <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Location Details -->
+                <div class="contact-display-card">
+                    <div class="cdc-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Current Location</h3>
+                    <p class="cdc-desc">Available for hybrid roles in Delhi NCR and remote roles globally.</p>
+                    <p class="cdc-loc-text"><i class="fa-solid fa-earth-asia"></i> New Delhi, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Rohit Kumar. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/Rohit-Yadav123" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/rohit-kumar-yadav-32b963293/" target="_blank"
+                    rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
